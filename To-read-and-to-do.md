@@ -6,8 +6,10 @@
 
 
 ***
-New features plan:
+New features plan (without priority):
 0. Create shared library. With open-rights books
 1. Add .fb2 file to input
 2. Make audio-version of text piece
 3. Add pictures from book
+4. Change auto-sending time
+5. 
