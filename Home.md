@@ -1,7 +1,7 @@
 # Intro
 Welcome to the PartyBook wiki!
 
-PartyBook - is a uniq telegram bot that allows reading book via telegram. Not uniq, of course :)
+PartyBook - is a unique telegram bot that allows reading book via telegram. Not unique at all, of course :)
 
 It would be helpful if you often forget or postpone reading book.
 
