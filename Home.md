@@ -13,3 +13,6 @@ Output: message with next piece of text
 
 Auto-send at 20:20 every day.
 
+***
+
+[Command list](https://github.com/axtrace/PartyBook/wiki/Command-list)
