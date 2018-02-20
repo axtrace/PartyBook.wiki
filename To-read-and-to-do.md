@@ -3,3 +3,11 @@
 3. Multitier architecture: https://en.wikipedia.org/wiki/Multitier_architecture
 4. Implement SQL-stored procedures: https://en.wikipedia.org/wiki/Stored_procedure
 5. Ask about DB rollover and docer (something I know from ml_course)
+
+
+***
+New features plan:
+0. Create shared library. With open-rights books
+1. Add .fb2 file to input
+2. Make audio-version of text piece
+3. Add pictures from book
