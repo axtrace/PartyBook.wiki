@@ -2,12 +2,13 @@
 2. Seperate class responsibility
 3. Multitier architecture: https://en.wikipedia.org/wiki/Multitier_architecture
 4. Implement SQL-stored procedures: https://en.wikipedia.org/wiki/Stored_procedure
-5. Ask about DB rollover and docer (something I know from ml_course)
+5. Ask about DB rollover and doker (something I know from ml_course)
 
 ***
 Refactoring
 1. Make OOP
 2. Cover by tests
+3. Use [webhook](https://github.com/eternnoir/pyTelegramBotAPI/blob/master/examples/webhook_examples/webhook_aiohttp_echo_bot.py)in telebot
 
 ***
 New features plan (without priority):
