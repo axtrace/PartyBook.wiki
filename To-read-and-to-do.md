@@ -12,6 +12,7 @@ Refactoring
 
 ***
 New features plan (without priority):
+
 -1. Choose separation style - for text and for poems.
 0. Create shared library. With open-rights books
 1. Add .fb2 file to input
